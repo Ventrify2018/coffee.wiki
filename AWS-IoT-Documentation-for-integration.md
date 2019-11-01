@@ -1,1 +1,4 @@
-[AWS DOCS](https://docs.aws.amazon.com/iot/index.html)
+* [AWS DOCS](https://docs.aws.amazon.com/iot/index.html)
+
+* [IoT Thing setup](https://hub.packtpub.com/build-an-iot-application-with-aws-iot-tutorial/)
+
