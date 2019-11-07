@@ -13,7 +13,10 @@
 ### Receive the message in a properly formatted JSON file that can easily be added straight to the database.  
 * Jeffrey assured us that we could send out JSON script and MQTT will send that to AWS IoT core as a JSON object. Therefore we expect to receive A JSON file and the other features that trickle down are built with this assumption.
   
-
+AWS Cognito is finished. Need a domain name to finish it which we do not have at the moment.
+Links for finishing:  
+[warrant](https://github.com/MetaMetricsInc/django-warrant)  
+[different way](https://github.com/labd/django-cognito-jwt)  
 
 
 
